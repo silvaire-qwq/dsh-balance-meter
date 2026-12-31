@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Guthabenanzeige",
+    "description": "Zeigt das Guthaben deines DeepSeek-Kontos und schätzt die heutigen Gesamtkosten über alle Sitzungen, die Gesamtkosten dieses Chats, die aktuelle Runde und den aktuellen Schritt neben den Eingabestatistiken. Beim Aufklappen erscheint zuerst die Heute-Zeile, danach die drei Kostenzeilen des Chats; solange das Panel geöffnet ist, wird das Guthaben automatisch aktualisiert. Die Beträge sind Schätzungen aus protokolliertem Tokenverbrauch und den veröffentlichten DeepSeek-Modellpreisen, keine Abrechnung der Plattform; die Preisliste für deepseek-flash und deepseek-v4-pro vom 2026-12-27 ist enthalten."
+  }
+}

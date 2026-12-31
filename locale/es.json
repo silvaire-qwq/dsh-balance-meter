@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Medidor de saldo",
+    "description": "Muestra el saldo de tu cuenta de DeepSeek y estima el gasto total de hoy entre sesiones, el gasto total de esta conversación, el gasto del turno actual y el gasto del paso actual junto a las estadísticas del compositor. Al expandirlo aparece primero la fila de hoy y después las tres filas de coste de la conversación, y el saldo se actualiza automáticamente mientras el panel está abierto. Los importes son estimaciones basadas en el uso registrado y en las tarifas publicadas de DeepSeek, no una factura de la plataforma; incluye las tarifas de deepseek-flash y deepseek-v4-pro del 2026-12-27."
+  }
+}

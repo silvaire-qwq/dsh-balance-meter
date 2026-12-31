@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Balance meter",
+    "description": "Shows your DeepSeek account balance and estimates total spend today across sessions, this chat's total spend, current turn spend, and current step spend beside the token usage pill. Expanding shows the today row first, then the three chat cost rows, and the balance refreshes automatically while the panel is open. Costs are estimates from logged token usage and DeepSeek's published model rates, not a Platform bill; the 2026-12-27 price sheet covers deepseek-flash and deepseek-v4-pro."
+  }
+}

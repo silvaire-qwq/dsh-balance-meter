@@ -1,0 +1,3 @@
+- insert:
+    - id: balance-meter
+      name: '@local/dsh-balance-meter'

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Compteur de solde",
+    "description": "Affiche le solde de votre compte DeepSeek et estime les dépenses totales du jour toutes sessions confondues, les dépenses totales de cette conversation, la dépense du tour actuel et celle de l'étape actuelle à côté des statistiques de saisie. Développé, le panneau affiche d'abord la ligne du jour puis les trois lignes de coût de la conversation, et le solde s'actualise automatiquement tant qu'il reste ouvert. Les montants sont des estimations calculées à partir des jetons enregistrés et des tarifs publiés de DeepSeek, et non une facture de la plateforme ; les tarifs de deepseek-flash et deepseek-v4-pro au 2026-12-27 sont intégrés."
+  }
+}
